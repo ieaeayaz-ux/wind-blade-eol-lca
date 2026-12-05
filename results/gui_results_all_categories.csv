@@ -1,0 +1,176 @@
+product_system,impact_category,unit,amount
+"Blade end-of-life, cement co-processing (cut-off",Ecotoxicity freshwater (organics),CTUe,0.5055996317030459
+"Blade end-of-life, cement co-processing (cut-off",Ecotoxicity freshwater (inorganics),CTUe,104.90279671978466
+"Blade end-of-life, cement co-processing (cut-off",Ionising radiation (human health),kBq U235 eq,6.009945834378476
+"Blade end-of-life, cement co-processing (cut-off",Ozone depletion,kg CFC11 eq,1.1194363038136976e-07
+"Blade end-of-life, cement co-processing (cut-off",Eutrophication marine,kg N eq,0.019014447807771156
+"Blade end-of-life, cement co-processing (cut-off",Eutrophication terrestrial,mol N eq,0.20576985001891918
+"Blade end-of-life, cement co-processing (cut-off",Acidification,mol H+ eq,0.08757635394653761
+"Blade end-of-life, cement co-processing (cut-off",Photochemical ozone formation (human health),kg NMVOC eq,0.05422208132932939
+"Blade end-of-life, cement co-processing (cut-off",Particulate matter,disease incidence,7.931613265906545e-07
+"Blade end-of-life, cement co-processing (cut-off",Eutrophication freshwater,kg P eq,1.7488450020550572e-06
+"Blade end-of-life, cement co-processing (cut-off",Land use,dimensionless (pt),10.915199158064539
+"Blade end-of-life, cement co-processing (cut-off",Water use,m3 world eq,4643.129349134783
+"Blade end-of-life, cement co-processing (cut-off",Resource use minerals and metals,kg Sb eq,3.051926873829019e-06
+"Blade end-of-life, cement co-processing (cut-off",Resource use fossils,MJ (net calorific),630.121383197253
+"Blade end-of-life, cement co-processing (cut-off",Human toxicity cancer (organics), CTUh ,4.756874826842483e-09
+"Blade end-of-life, cement co-processing (cut-off",Human toxicity non-cancer (inorganics),CTUh,1.6522923936977427e-07
+"Blade end-of-life, cement co-processing (cut-off",Human toxicity non-cancer (organics),CTUh,3.506241773960332e-09
+"Blade end-of-life, cement co-processing (cut-off",Climate change (fossil),kg CO2 eq,815.4200750340979
+"Blade end-of-life, cement co-processing (cut-off",Human toxicity non-cancer,CTUh,1.6873548114373462e-07
+"Blade end-of-life, cement co-processing (cut-off",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, cement co-processing (cut-off",Climate change,kg CO2 eq,815.4200750340979
+"Blade end-of-life, cement co-processing (cut-off",Human toxicity cancer, CTUh ,2.4546905280440624e-09
+"Blade end-of-life, cement co-processing (cut-off",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, cement co-processing (cut-off",Ecotoxicity freshwater,CTUe,105.40839635148768
+"Blade end-of-life, cement co-processing (cut-off",Human toxicity cancer (inorganics), CTUh ,1.0092391310222825e-09
+"Blade end-of-life, cement co-processing (substitution)",Ecotoxicity freshwater (organics),CTUe,-3.4410016882883263
+"Blade end-of-life, cement co-processing (substitution)",Ecotoxicity freshwater (inorganics),CTUe,49.46940728275775
+"Blade end-of-life, cement co-processing (substitution)",Ionising radiation (human health),kBq U235 eq,5.140114984547284
+"Blade end-of-life, cement co-processing (substitution)",Ozone depletion,kg CFC11 eq,-1.724902788307793e-08
+"Blade end-of-life, cement co-processing (substitution)",Eutrophication marine,kg N eq,-0.15321987529122386
+"Blade end-of-life, cement co-processing (substitution)",Eutrophication terrestrial,mol N eq,-1.6900468561817357
+"Blade end-of-life, cement co-processing (substitution)",Acidification,mol H+ eq,-0.514036441752411
+"Blade end-of-life, cement co-processing (substitution)",Photochemical ozone formation (human health),kg NMVOC eq,-0.4588178264092795
+"Blade end-of-life, cement co-processing (substitution)",Particulate matter,disease incidence,-5.8451149702528665e-06
+"Blade end-of-life, cement co-processing (substitution)",Eutrophication freshwater,kg P eq,-1.1620770155206455e-05
+"Blade end-of-life, cement co-processing (substitution)",Land use,dimensionless (pt),-109.91561454246492
+"Blade end-of-life, cement co-processing (substitution)",Water use,m3 world eq,3728.891007287777
+"Blade end-of-life, cement co-processing (substitution)",Resource use minerals and metals,kg Sb eq,1.7214850517058157e-06
+"Blade end-of-life, cement co-processing (substitution)",Resource use fossils,MJ (net calorific),-9146.109305283891
+"Blade end-of-life, cement co-processing (substitution)",Human toxicity cancer (organics), CTUh ,-1.1944825644862925e-07
+"Blade end-of-life, cement co-processing (substitution)",Human toxicity non-cancer (inorganics),CTUh,-5.0581936994643826e-08
+"Blade end-of-life, cement co-processing (substitution)",Human toxicity non-cancer (organics),CTUh,-1.214605638235927e-07
+"Blade end-of-life, cement co-processing (substitution)",Climate change (fossil),kg CO2 eq,-273.2127982129411
+"Blade end-of-life, cement co-processing (substitution)",Human toxicity non-cancer,CTUh,-1.7204250081823651e-07
+"Blade end-of-life, cement co-processing (substitution)",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, cement co-processing (substitution)",Climate change,kg CO2 eq,-273.2127982129411
+"Blade end-of-life, cement co-processing (substitution)",Human toxicity cancer, CTUh ,2.4853465873666886e-10
+"Blade end-of-life, cement co-processing (substitution)",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, cement co-processing (substitution)",Ecotoxicity freshwater,CTUe,46.02840559446943
+"Blade end-of-life, cement co-processing (substitution)",Human toxicity cancer (inorganics), CTUh ,-2.028896733985947e-10
+"Blade end-of-life, incineration",Ecotoxicity freshwater (organics),CTUe,45.450179005981596
+"Blade end-of-life, incineration",Ecotoxicity freshwater (inorganics),CTUe,-246.6938455031962
+"Blade end-of-life, incineration",Ionising radiation (human health),kBq U235 eq,-42.173044430303946
+"Blade end-of-life, incineration",Ozone depletion,kg CFC11 eq,-2.666382543422618e-05
+"Blade end-of-life, incineration",Eutrophication marine,kg N eq,-0.19339052219318167
+"Blade end-of-life, incineration",Eutrophication terrestrial,mol N eq,-1.9550246922131966
+"Blade end-of-life, incineration",Acidification,mol H+ eq,-2.510962077450812
+"Blade end-of-life, incineration",Photochemical ozone formation (human health),kg NMVOC eq,-0.6604980169552013
+"Blade end-of-life, incineration",Particulate matter,disease incidence,-2.4334269268685577e-05
+"Blade end-of-life, incineration",Eutrophication freshwater,kg P eq,-5.381999607899883e-05
+"Blade end-of-life, incineration",Land use,dimensionless (pt),-0.0
+"Blade end-of-life, incineration",Water use,m3 world eq,80.49169830890865
+"Blade end-of-life, incineration",Resource use minerals and metals,kg Sb eq,-0.0004180679359915257
+"Blade end-of-life, incineration",Resource use fossils,MJ (net calorific),-5230.162891730286
+"Blade end-of-life, incineration",Human toxicity cancer (organics), CTUh ,-4.898349661025051e-08
+"Blade end-of-life, incineration",Human toxicity non-cancer (inorganics),CTUh,5.159808785076691e-07
+"Blade end-of-life, incineration",Human toxicity non-cancer (organics),CTUh,-2.434992741554793e-08
+"Blade end-of-life, incineration",Climate change (fossil),kg CO2 eq,349.2422911149729
+"Blade end-of-life, incineration",Human toxicity non-cancer,CTUh,4.916309510921212e-07
+"Blade end-of-life, incineration",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, incineration",Climate change,kg CO2 eq,349.2422911149729
+"Blade end-of-life, incineration",Human toxicity cancer, CTUh ,-2.4294152090398057e-08
+"Blade end-of-life, incineration",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, incineration",Ecotoxicity freshwater,CTUe,-201.24366649721458
+"Blade end-of-life, incineration",Human toxicity cancer (inorganics), CTUh ,-4.431177382251378e-09
+"Blade end-of-life, landfill",Ecotoxicity freshwater (organics),CTUe,246.36526314599217
+"Blade end-of-life, landfill",Ecotoxicity freshwater (inorganics),CTUe,30.518012168931232
+"Blade end-of-life, landfill",Ionising radiation (human health),kBq U235 eq,1.349195499141448
+"Blade end-of-life, landfill",Ozone depletion,kg CFC11 eq,8.542593729476584e-07
+"Blade end-of-life, landfill",Eutrophication marine,kg N eq,0.03746640654532524
+"Blade end-of-life, landfill",Eutrophication terrestrial,mol N eq,0.4098006494078888
+"Blade end-of-life, landfill",Acidification,mol H+ eq,0.1568730335970747
+"Blade end-of-life, landfill",Photochemical ozone formation (human health),kg NMVOC eq,0.11638269746794315
+"Blade end-of-life, landfill",Particulate matter,disease incidence,1.4604275228367621e-05
+"Blade end-of-life, landfill",Eutrophication freshwater,kg P eq,0.021593438853208965
+"Blade end-of-life, landfill",Land use,dimensionless (pt),-0.0
+"Blade end-of-life, landfill",Water use,m3 world eq,1.758092437456508
+"Blade end-of-life, landfill",Resource use minerals and metals,kg Sb eq,2.1154938199659446e-06
+"Blade end-of-life, landfill",Resource use fossils,MJ (net calorific),458.03405871472165
+"Blade end-of-life, landfill",Human toxicity cancer (organics), CTUh ,7.934756758728083e-09
+"Blade end-of-life, landfill",Human toxicity non-cancer (inorganics),CTUh,1.0963822864145437e-07
+"Blade end-of-life, landfill",Human toxicity non-cancer (organics),CTUh,3.652367726932688e-08
+"Blade end-of-life, landfill",Climate change (fossil),kg CO2 eq,30.271990494101736
+"Blade end-of-life, landfill",Human toxicity non-cancer,CTUh,1.461619059107813e-07
+"Blade end-of-life, landfill",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, landfill",Climate change,kg CO2 eq,30.271990494101736
+"Blade end-of-life, landfill",Human toxicity cancer, CTUh ,2.821627351234434e-09
+"Blade end-of-life, landfill",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, landfill",Ecotoxicity freshwater,CTUe,276.8832753149233
+"Blade end-of-life, landfill",Human toxicity cancer (inorganics), CTUh ,7.716143580613852e-10
+"Blade end-of-life, mechanical recycling (cut-off)",Ecotoxicity freshwater (organics),CTUe,4.137916825007493
+"Blade end-of-life, mechanical recycling (cut-off)",Ecotoxicity freshwater (inorganics),CTUe,107.68618814319017
+"Blade end-of-life, mechanical recycling (cut-off)",Ionising radiation (human health),kBq U235 eq,6.185427458303547
+"Blade end-of-life, mechanical recycling (cut-off)",Ozone depletion,kg CFC11 eq,2.2325363990836923e-07
+"Blade end-of-life, mechanical recycling (cut-off)",Eutrophication marine,kg N eq,0.0315393906742899
+"Blade end-of-life, mechanical recycling (cut-off)",Eutrophication terrestrial,mol N eq,0.34287154808058773
+"Blade end-of-life, mechanical recycling (cut-off)",Acidification,mol H+ eq,0.13357416450301854
+"Blade end-of-life, mechanical recycling (cut-off)",Photochemical ozone formation (human health),kg NMVOC eq,0.09224574889856887
+"Blade end-of-life, mechanical recycling (cut-off)",Particulate matter,disease incidence,5.9119296325008845e-06
+"Blade end-of-life, mechanical recycling (cut-off)",Eutrophication freshwater,kg P eq,0.007370101336383897
+"Blade end-of-life, mechanical recycling (cut-off)",Land use,dimensionless (pt),10.91519915806454
+"Blade end-of-life, mechanical recycling (cut-off)",Water use,m3 world eq,4643.411004896247
+"Blade end-of-life, mechanical recycling (cut-off)",Resource use minerals and metals,kg Sb eq,3.356611333999606e-06
+"Blade end-of-life, mechanical recycling (cut-off)",Resource use fossils,MJ (net calorific),709.0825903016905
+"Blade end-of-life, mechanical recycling (cut-off)",Human toxicity cancer (organics), CTUh ,5.27823511757478e-09
+"Blade end-of-life, mechanical recycling (cut-off)",Human toxicity non-cancer (inorganics),CTUh,1.8262210155812605e-07
+"Blade end-of-life, mechanical recycling (cut-off)",Human toxicity non-cancer (organics),CTUh,4.591530905685496e-09
+"Blade end-of-life, mechanical recycling (cut-off)",Climate change (fossil),kg CO2 eq,51.010468120804575
+"Blade end-of-life, mechanical recycling (cut-off)",Human toxicity non-cancer,CTUh,1.872136324638116e-07
+"Blade end-of-life, mechanical recycling (cut-off)",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, mechanical recycling (cut-off)",Climate change,kg CO2 eq,51.010468120804575
+"Blade end-of-life, mechanical recycling (cut-off)",Human toxicity cancer, CTUh ,2.6949062449448182e-09
+"Blade end-of-life, mechanical recycling (cut-off)",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, mechanical recycling (cut-off)",Ecotoxicity freshwater,CTUe,111.82410496819766
+"Blade end-of-life, mechanical recycling (cut-off)",Human toxicity cancer (inorganics), CTUh ,1.176019159064709e-09
+"Blade end-of-life, mechanical recycling (substitution, filler)",Ecotoxicity freshwater (organics),CTUe,-6.6610595719754535
+"Blade end-of-life, mechanical recycling (substitution, filler)",Ecotoxicity freshwater (inorganics),CTUe,74.35834927745509
+"Blade end-of-life, mechanical recycling (substitution, filler)",Ionising radiation (human health),kBq U235 eq,-2.1970176701297297
+"Blade end-of-life, mechanical recycling (substitution, filler)",Ozone depletion,kg CFC11 eq,-1.7831463600916307e-06
+"Blade end-of-life, mechanical recycling (substitution, filler)",Eutrophication marine,kg N eq,0.017288519950215613
+"Blade end-of-life, mechanical recycling (substitution, filler)",Eutrophication terrestrial,mol N eq,0.18780222983058772
+"Blade end-of-life, mechanical recycling (substitution, filler)",Acidification,mol H+ eq,0.10660839930301855
+"Blade end-of-life, mechanical recycling (substitution, filler)",Photochemical ozone formation (human health),kg NMVOC eq,0.04470009373009544
+"Blade end-of-life, mechanical recycling (substitution, filler)",Particulate matter,disease incidence,5.853011662719485e-06
+"Blade end-of-life, mechanical recycling (substitution, filler)",Eutrophication freshwater,kg P eq,0.007368511638550025
+"Blade end-of-life, mechanical recycling (substitution, filler)",Land use,dimensionless (pt),10.91519915806454
+"Blade end-of-life, mechanical recycling (substitution, filler)",Water use,m3 world eq,4643.4110045194675
+"Blade end-of-life, mechanical recycling (substitution, filler)",Resource use minerals and metals,kg Sb eq,3.234549576012978e-06
+"Blade end-of-life, mechanical recycling (substitution, filler)",Resource use fossils,MJ (net calorific),334.4297462375765
+"Blade end-of-life, mechanical recycling (substitution, filler)",Human toxicity cancer (organics), CTUh ,2.052006528584501e-09
+"Blade end-of-life, mechanical recycling (substitution, filler)",Human toxicity non-cancer (inorganics),CTUh,1.4995104730259493e-07
+"Blade end-of-life, mechanical recycling (substitution, filler)",Human toxicity non-cancer (organics),CTUh,2.882358511317123e-09
+"Blade end-of-life, mechanical recycling (substitution, filler)",Climate change (fossil),kg CO2 eq,29.05289227563778
+"Blade end-of-life, mechanical recycling (substitution, filler)",Human toxicity non-cancer,CTUh,1.5283340581391207e-07
+"Blade end-of-life, mechanical recycling (substitution, filler)",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, mechanical recycling (substitution, filler)",Climate change,kg CO2 eq,29.05289227563778
+"Blade end-of-life, mechanical recycling (substitution, filler)",Human toxicity cancer, CTUh ,6.87044525242458e-10
+"Blade end-of-life, mechanical recycling (substitution, filler)",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, mechanical recycling (substitution, filler)",Ecotoxicity freshwater,CTUe,67.69728970547963
+"Blade end-of-life, mechanical recycling (substitution, filler)",Human toxicity cancer (inorganics), CTUh ,8.278522723126291e-10
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Ecotoxicity freshwater (organics),CTUe,-228.10841872994567
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Ecotoxicity freshwater (inorganics),CTUe,-1774.789834414073
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Ionising radiation (human health),kBq U235 eq,-541.3823127793629
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Ozone depletion,kg CFC11 eq,-6.501522203180192e-05
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Eutrophication marine,kg N eq,-0.7151851449543688
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Eutrophication terrestrial,mol N eq,-5.573816029852737
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Acidification,mol H+ eq,-0.8974414501006479
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Photochemical ozone formation (human health),kg NMVOC eq,-1.5571676046916039
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Particulate matter,disease incidence,-7.556353417923745e-06
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Eutrophication freshwater,kg P eq,0.002479237419970447
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Land use,dimensionless (pt),10.915199158064537
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Water use,m3 world eq,4426.907859225575
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Resource use minerals and metals,kg Sb eq,-0.0001021917770385554
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Resource use fossils,MJ (net calorific),-7579.709974724417
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Human toxicity cancer (organics), CTUh ,-9.482811740110653e-08
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Human toxicity non-cancer (inorganics),CTUh,-2.6530729124619905e-06
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Human toxicity non-cancer (organics),CTUh,-1.0323909332961649e-07
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Climate change (fossil),kg CO2 eq,-531.954514658998
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Human toxicity non-cancer,CTUh,-2.756312005791606e-06
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Climate change (biogenic),kg CO2 eq,-0.0
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Climate change,kg CO2 eq,-531.954514658998
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Human toxicity cancer, CTUh ,-8.461458833177851e-08
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Climate change (land use),kg CO2 eq,-0.0
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Ecotoxicity freshwater,CTUe,-2002.8982531440179
+"Blade end-of-life, mechanical recycling (substitution, glass fibre)",Human toxicity cancer (inorganics), CTUh ,-5.1624801995233094e-08
