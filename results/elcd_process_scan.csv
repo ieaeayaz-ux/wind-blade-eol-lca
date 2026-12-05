@@ -1,0 +1,370 @@
+group,name,location,category,id
+landfill,"Landfill of biodegradable waste, at landfill site, landfill including landfill gas utilisation and leachate treatment and without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,89863fcf-3306-11dd-bd11-0800200c9a66
+landfill,"Landfill of ferro metals, at landfill site, landfill including leachate treatment and without collection, transport and pre-treatment",EU-27,End-of-life treatment/Landfilling,64197301-3307-11dd-bd11-0800200c9a66
+landfill,"Landfill of glass/inert waste, at landfill site, landfill including leachate treatment and without collection, transport and pre-treatment",EU-27,End-of-life treatment/Landfilling,64197304-3307-11dd-bd11-0800200c9a66
+landfill,"Landfill of municipal solid waste, AT, DE, IT, LU, NL, SE, CH technology mix, at landfill site, landfill including landfill gas utilisation and leachate treatment, without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,89863fcb-3306-11dd-bd11-0800200c9a66
+landfill,"Landfill of municipal solid waste, BE, DK technology mix, at landfill site, landfill including landfill gas utilisation and leachate treatment, without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,76cda430-429d-11dd-ae16-0800200c9a66
+landfill,"Landfill of municipal solid waste, ES, GR, PT technology mix, at landfill site, landfill including landfill gas utilisation and leachate treatment, without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,89863fcc-3306-11dd-bd11-0800200c9a66
+landfill,"Landfill of municipal solid waste, FR, GB, IE, FI, NO technology mix, at landfill site, landfill including landfill gas utilisation and leachate treatment, without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,89863fcd-3306-11dd-bd11-0800200c9a66
+landfill,"Landfill of paper waste, at landfill site, landfill including landfill gas utilisation and leachate treatment and without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,89863fce-3306-11dd-bd11-0800200c9a66
+landfill,"Landfill of plastic waste, at landfill site, landfill including landfill gas utilisation and leachate treatment and without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,64197300-3307-11dd-bd11-0800200c9a66
+landfill,"Landfill of textiles, at landfill site, landfill including landfill gas utilisation and leachate treatment and without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,89863fd0-3306-11dd-bd11-0800200c9a66
+landfill,"Landfill of untreated wood, at landfill site, landfill including landfill gas utilisation and leachate treatment and without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,64197302-3307-11dd-bd11-0800200c9a66
+landfill,"Landfill of wood products (OSB, particle board), at landfill site, landfill including landfill gas utilisation and leachate treatment and without collection, transport and   pre-treatment",EU-27,End-of-life treatment/Landfilling,64197303-3307-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of biodegradable waste fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,3c0a1214-f4b2-4254-8fca-1d9e6ee9839f
+incineration,"Waste incineration of biodegradable waste fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,898618bc-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of ferro metals, at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,870ed176-3e13-4baa-8488-bbc3c9579ec5
+incineration,"Waste incineration of ferro metals, at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc7-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of glass/inert material, at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,60815257-bdaa-495a-a8da-163c5ed2439d
+incineration,"Waste incineration of glass/inert material, at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc8-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,4f035020-4599-424d-8f48-627b35dd1a7f
+incineration,"Waste incineration of municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,898618ba-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of paper fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,77b31dcd-5acd-47bf-8b6e-d9eadfd8b136
+incineration,"Waste incineration of paper fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,898618bb-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of plastics (Nylon 6 GF 30, Nylon 66 GF 30), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,400af2ce-8ec3-45a7-b700-8fbc50b16346
+incineration,"Waste incineration of plastics (Nylon 6 GF 30, Nylon 66 GF 30), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc5-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of plastics (Nylon 6, Nylon 66, PAN), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,14d74618-44f7-40d7-8b35-4364e23c76bb
+incineration,"Waste incineration of plastics (Nylon 6, Nylon 66, PAN), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc4-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of plastics (PE, PP, PS, PB), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc2-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of plastics (PE, PP, PS, PB), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,e01167ad-6cf8-47a7-8df9-e89bf35cb704
+incineration,"Waste incineration of plastics (PET, PMMA, PC), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc3-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of plastics (PET, PMMA, PC), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,9c0cf135-02aa-46a1-ae22-dfa2683c9bd8
+incineration,"Waste incineration of plastics (rigid PVC), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc6-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of plastics (rigid PVC), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,962fee73-e692-4ae2-812d-ffac7edce7ba
+incineration,"Waste incineration of plastics (unspecified) fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,46d6bd5b-16e1-459c-a018-340f33ed2f72
+incineration,"Waste incineration of plastics (unspecified) fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc1-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of textile fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,7e2bfb23-9f75-4976-af0a-1dfef7fb3ec3
+incineration,"Waste incineration of textile fraction in municipal solid waste (MSW), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc0-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of untreated wood (10,7% water content), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fc9-3306-11dd-bd11-0800200c9a66
+incineration,"Waste incineration of untreated wood (10,7% water content), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,c6f0b870-89bc-414f-a7b4-3398f56eae25
+incineration,"Waste incineration of wood products (OSB, particle board), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,39f61d7a-9cea-4e61-b292-50ad6ee05ccc
+incineration,"Waste incineration of wood products (OSB, particle board), at plant, average European waste-to-energy plant, without collection, transport and pre-treatment",EU-27,End-of-life treatment/Energy recycling,89863fca-3306-11dd-bd11-0800200c9a66
+electricity,Dummy_electricity,,Dummy processes,c8ac7514-9aa7-46cb-9dd7-0c33667f1f92
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 115-220V",ES,Energy carriers and technologies/Electricity,f0a6c237-873e-474e-a9cb-bcff8a6b3fe2
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 125-220V",IT,Energy carriers and technologies/Electricity,22b890c0-bd7b-47e4-b3a0-d4010c084cf5
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",SK,Energy carriers and technologies/Electricity,05c86203-18c2-4f05-9ff2-a36dd58eed76
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",HU,Energy carriers and technologies/Electricity,0965577d-4e1a-44d0-bcc9-6e309fec0d3c
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",EU-27,Energy carriers and technologies/Electricity,0a1b40db-5645-4db8-a887-eb09300b7b74
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",NL,Energy carriers and technologies/Electricity,11ab0f24-1ecf-4842-b776-b19afc92333f
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",MT,Energy carriers and technologies/Electricity,122978f4-0218-4b39-aa09-42d7cb14d4c5
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",IE,Energy carriers and technologies/Electricity,2b66a2ac-f96a-4e91-b187-a45b537cfc96
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",UCTE,Energy carriers and technologies/Electricity,356ce2fc-0df1-469a-9c15-9646b2c1ec2a
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",DK,Energy carriers and technologies/Electricity,3d077a81-6925-4696-ba03-d711acb24a7c
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",CY,Energy carriers and technologies/Electricity,49ee616a-8dad-4c26-bb50-abd04adeedb6
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",LV,Energy carriers and technologies/Electricity,4bc5e589-2ac4-488c-b2d5-fc9f745ca504
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",PL,Energy carriers and technologies/Electricity,5b0b8cd1-d964-4273-bd13-896190ec41cf
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",FI,Energy carriers and technologies/Electricity,6dd69400-9e1d-4376-a6f3-260877acd194
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",FR,Energy carriers and technologies/Electricity,6f918155-8d6f-4d95-aaaa-eba7f2be25e2
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",CH,Energy carriers and technologies/Electricity,7f1de1fe-d47c-4ab8-bfa8-cdb5018ed1f2
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",RO,Energy carriers and technologies/Electricity,7f44a654-6903-49b8-b155-67f229248cac
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",GR,Energy carriers and technologies/Electricity,88f51b8a-3e69-4213-9f65-760723f2ca40
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",LT,Energy carriers and technologies/Electricity,9c9dd298-4ea5-422e-a6d0-73cd868252ba
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",DE,Energy carriers and technologies/Electricity,a1388758-0402-40c4-976b-6a805c8e46e0
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",SI,Energy carriers and technologies/Electricity,a8db2e01-c0c5-4ad4-bd4d-55496ce0a60a
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",BG,Energy carriers and technologies/Electricity,a8f340cd-22fb-4466-ba73-ce7adf046a91
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",LU,Energy carriers and technologies/Electricity,acb2802d-9569-429e-a80a-3a3023806923
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",SE,Energy carriers and technologies/Electricity,b5a4b8f5-7105-49d5-a36e-799bf629a650
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",IS,Energy carriers and technologies/Electricity,b69dff2a-16cb-4eb0-beeb-bdca20b60f00
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",PT,Energy carriers and technologies/Electricity,b9562ec9-10cb-410a-a23c-146178662d30
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",GB,Energy carriers and technologies/Electricity,bf65c4c5-175d-47ac-bcd2-27f418f3c4f4
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",BE,Energy carriers and technologies/Electricity,c76c5714-f383-44f8-8882-f27d790042ef
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",IT,Energy carriers and technologies/Electricity,ce82b33c-ea98-4ba2-b7cd-1838deff792d
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",CZ,Energy carriers and technologies/Electricity,d34cad37-8fbd-466f-b5db-9677f90b768d
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",ES,Energy carriers and technologies/Electricity,e9d82aa9-0160-4993-8945-6c4a41dc594f
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",EE,Energy carriers and technologies/Electricity,eeedcfdc-042d-47d7-be9b-f7f23a58b2a5
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",AT,Energy carriers and technologies/Electricity,f64909f4-e093-4400-91be-d6ea7f1a6907
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 1kV - 60kV",NO,Energy carriers and technologies/Electricity,f80f77ee-c7f2-495f-ad0f-bfeed7bdb820
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",EE,Energy carriers and technologies/Electricity,0d87bcf9-cbe5-4df9-8715-659f71c6e288
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",SI,Energy carriers and technologies/Electricity,155a3c36-6185-4a54-bea8-87bcad6727f8
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",PL,Energy carriers and technologies/Electricity,1598ea72-ae02-42fc-ae87-7dbe90df17ce
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",LV,Energy carriers and technologies/Electricity,4276d3c9-7b96-4dd7-893c-63e6eb801167
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",IE,Energy carriers and technologies/Electricity,493e9446-ad0f-437c-a7f8-fa11b3f315ca
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",GR,Energy carriers and technologies/Electricity,792de09a-4a8f-4e97-9305-a5da187411e6
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",CZ,Energy carriers and technologies/Electricity,b255d9fc-82ea-4f5c-acf2-30e13df2c86a
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",HU,Energy carriers and technologies/Electricity,c3dc3f1f-3641-4bfd-a04a-8e8432fc730e
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",SK,Energy carriers and technologies/Electricity,fc7889ca-c29d-4266-87bc-01b0fbc01d9b
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 220V",LT,Energy carriers and technologies/Electricity,fde3d025-2889-4e04-a6ff-0dd9a6b79b80
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230-240V",GB,Energy carriers and technologies/Electricity,00043bd2-4563-4d73-8df8-b84b5d8902fc
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",SE,Energy carriers and technologies/Electricity,0982d3bc-3459-44f8-82d4-c0b90b3bcafc
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",NO,Energy carriers and technologies/Electricity,1e17b418-defe-4d75-87ec-9c0d8a398859
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",BE,Energy carriers and technologies/Electricity,383a1240-40c5-483a-bfae-1dbe2cd63f92
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",DE,Energy carriers and technologies/Electricity,48ab6f40-203b-4895-8742-9bdbef55e494
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",FI,Energy carriers and technologies/Electricity,48e2653b-8ca0-4eb7-97e5-721b0508f514
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",BG,Energy carriers and technologies/Electricity,5ee552e7-487b-43df-84ec-de7dd7ea704b
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",NL,Energy carriers and technologies/Electricity,ba65b4f5-b979-4609-81ff-d0e16d8d2e59
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",DK,Energy carriers and technologies/Electricity,c51b3a74-4a67-483b-be83-b6d6b8d21061
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",FR,Energy carriers and technologies/Electricity,c8d7f695-1c5b-4f9a-8491-8c58c20c190f
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",LU,Energy carriers and technologies/Electricity,ce4612ca-2d6b-43a9-a9dc-069847d4f000
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",IS,Energy carriers and technologies/Electricity,d5d84799-7696-4876-87d3-0a02fcf26e93
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",CH,Energy carriers and technologies/Electricity,de60e9f5-87a0-40cb-ae54-11ec7eac8909
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",RO,Energy carriers and technologies/Electricity,e7ca53ec-792e-4573-92ca-9752658e8e9d
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",PT,Energy carriers and technologies/Electricity,f19d5cc5-9c0b-466a-9575-6b0d07e022a3
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 230V",AT,Energy carriers and technologies/Electricity,f8a2668d-9b8c-4759-b736-1b848a211902
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 240V",CY,Energy carriers and technologies/Electricity,25d4e2b2-18a7-442f-9d15-40bfcb9f4cb2
+electricity,"Electricity Mix, consumption mix, at consumer, AC, 240V",MT,Energy carriers and technologies/Electricity,792c15e6-551f-4917-8975-77ad962d0e3f
+electricity,"Electricity Mix, consumption mix, at consumer, AC, < 1kV",EU-27,Energy carriers and technologies/Electricity,001b3cb7-b868-4061-8a91-3e6d7bcc90c6
+electricity,"Electricity Mix, consumption mix, at consumer, AC, < 1kV",UCTE,Energy carriers and technologies/Electricity,83c1f02c-f2ef-4ac4-9a57-ac2172c38d15
+electricity,"Electricity from hydro power, production mix, at power plant, AC, 230V",RER,Energy carriers and technologies/Electricity,a23ee124-6076-47c7-b8c3-808fab198c08
+electricity,"Electricity from hydroelectric power plants, production mix, at power plant, AC, < 1kV",RER,Energy carriers and technologies/Electricity,99aa831c-4c28-438f-a87a-82382f5ef5df
+electricity,"Electricity from wind power, production mix, at power plant, AC, < 1kV",RER,Energy carriers and technologies/Electricity,fe1c3d03-072b-4da7-8fff-3505f9b01efc
+electricity,"Electricity from wind power, production mix, at power plant, AC, <1kV",RER,Energy carriers and technologies/Electricity,961e7883-e692-4560-917f-a6a690a3fb6f
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",CY,Energy carriers and technologies/Electricity,0bd3aec8-286b-466f-868c-87917428450c
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",EE,Energy carriers and technologies/Electricity,0c9b2e27-57fe-4e75-9058-d42b8477fa1d
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",SE,Energy carriers and technologies/Electricity,0e1ac4e8-8ae8-4b49-ae23-9847ba1137b8
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",CZ,Energy carriers and technologies/Electricity,122b5032-1ece-45b3-bfce-69e49a819e22
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",IT,Energy carriers and technologies/Electricity,27cc76aa-c695-4632-a1d7-0d2d23001a0e
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",LU,Energy carriers and technologies/Electricity,461064b5-a622-4b6f-b11d-331a6c7ee56f
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",SK,Energy carriers and technologies/Electricity,474b5ca8-862d-4781-b196-027a0af4e1ea
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",GB,Energy carriers and technologies/Electricity,51f4fcad-9830-4345-9413-c7e06721885e
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",GR,Energy carriers and technologies/Electricity,56bb1f6d-e3d1-4a51-a491-7b444d8868c1
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",NL,Energy carriers and technologies/Electricity,5d040fa9-596c-4a94-b6ba-35b59e330699
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",DE,Energy carriers and technologies/Electricity,7e00d0fc-473a-4c90-89e5-0a586010bf31
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",EU-27,Energy carriers and technologies/Electricity,83d4634c-b70f-4bb3-8552-1cca6f6359b4
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",PL,Energy carriers and technologies/Electricity,8afa7a0b-e347-4de6-be55-5924ff61c03d
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",FR,Energy carriers and technologies/Electricity,905c6c3a-2a45-4568-ab2f-95fe1c7b4526
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",RO,Energy carriers and technologies/Electricity,90d398a8-7869-4dd0-8248-8e92129feea4
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",CH,Energy carriers and technologies/Electricity,91923998-4b7d-4822-b68e-2c11939ce912
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",ES,Energy carriers and technologies/Electricity,964c0681-d96b-4acb-ba0b-645c00968e84
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",PT,Energy carriers and technologies/Electricity,9810b455-d6be-49a7-9370-3c5d247a0e0f
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",DK,Energy carriers and technologies/Electricity,9ef365e3-abb5-4ce5-a36e-96b521ceaeb2
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",HU,Energy carriers and technologies/Electricity,a4545093-a3a1-4363-837f-1e196d53cbdd
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",LT,Energy carriers and technologies/Electricity,b65edef6-c33e-46dd-a953-6a18bbf88b32
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",NO,Energy carriers and technologies/Electricity,c4656800-3f33-485b-a29c-6dac4d5c9072
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",FI,Energy carriers and technologies/Electricity,c6bc869d-3e8a-481a-8f3f-469c082df65e
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",BE,Energy carriers and technologies/Electricity,c93541fe-0b28-40b8-a890-9948e9f1d41f
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",SI,Energy carriers and technologies/Electricity,db9f5e2b-4e51-4f82-912d-d26c91077f35
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",IS,Energy carriers and technologies/Electricity,e35262d2-f91a-487b-af42-7e88f30c0d71
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",MT,Energy carriers and technologies/Electricity,e7830723-15f7-47b8-8870-f30ca0c922e7
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",BG,Energy carriers and technologies/Electricity,eaf92022-e9ac-403f-ad93-b10dfe358d7b
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",IE,Energy carriers and technologies/Electricity,eb9ca519-6063-4b17-8626-9c4016f09b2b
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",AT,Energy carriers and technologies/Electricity,ec280d7b-d35b-4307-b0c4-05238af04fc0
+electricity,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",LV,Energy carriers and technologies/Electricity,f89a438f-fa10-4de7-8df8-aed25ebabecb
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 220V",IS,Energy carriers and technologies/Electricity,66f41d27-8e4f-40f8-bb3c-6be91f3856c5
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",FI,Energy carriers and technologies/Electricity,041ec348-4b41-4caa-afe6-8e322e1faa81
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",LU,Energy carriers and technologies/Electricity,05169f84-22bb-48aa-a054-6cb5317b7a97
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",SE,Energy carriers and technologies/Electricity,25b4f06b-38fa-4b67-b127-ff91027393ae
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",LV,Energy carriers and technologies/Electricity,3bb72bf4-9357-40c5-a65a-7a9d6d924bad
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",IT,Energy carriers and technologies/Electricity,451b20fe-d6e9-4a9a-8ece-69b30b790b13
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",BE,Energy carriers and technologies/Electricity,46d98b14-f729-4b2b-a91e-915835e15292
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",MT,Energy carriers and technologies/Electricity,47e713e0-916c-4a8d-b60c-33846509c9e0
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",DE,Energy carriers and technologies/Electricity,4883d4ff-3fe8-4d11-a049-e7057551f647
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",NO,Energy carriers and technologies/Electricity,519483d0-1f36-48aa-a0d1-65c052055b02
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",CH,Energy carriers and technologies/Electricity,51c6c54a-b0aa-4a40-8dd4-fd381cf28c62
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",CY,Energy carriers and technologies/Electricity,58f31cbd-ddc8-49ef-bae4-32ec8334984b
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",PT,Energy carriers and technologies/Electricity,69b8cf2e-e834-49be-8ed3-69a38f5e8154
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",DK,Energy carriers and technologies/Electricity,6b588e76-99dc-4c9a-aed7-a86bdb912d51
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",GR,Energy carriers and technologies/Electricity,7082a8ea-3655-4dcc-b40f-1c1d6f29d6b8
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",SK,Energy carriers and technologies/Electricity,7292f4ed-bb80-4d39-972d-971324b54dbb
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",IE,Energy carriers and technologies/Electricity,77189b3a-c5d6-41da-982a-aa992d29031f
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",LT,Energy carriers and technologies/Electricity,8f3cf12d-1b4f-468e-ab0e-f1a35412b199
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",GB,Energy carriers and technologies/Electricity,add1fa15-cb5f-4ce8-99d3-69ee463553e0
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",EE,Energy carriers and technologies/Electricity,af9ff0aa-465e-4ccd-9973-39bb3ae17be2
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",PL,Energy carriers and technologies/Electricity,b7021ebb-cd48-42ee-9efe-7312f539ec63
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",SI,Energy carriers and technologies/Electricity,b862569c-55d7-41f5-a0e1-e15f58e7687d
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",FR,Energy carriers and technologies/Electricity,c90a9be1-dc64-4c4a-b161-3f5e964aacf2
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",ES,Energy carriers and technologies/Electricity,d441b2b8-acdd-4825-8a8d-05a5cc5ab61a
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",CZ,Energy carriers and technologies/Electricity,dce81355-c4c0-486f-b442-5f10d67b3c18
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",HU,Energy carriers and technologies/Electricity,df5471d5-1f02-4aca-b3e8-a485d4303ae4
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",RO,Energy carriers and technologies/Electricity,ef6e9eae-f4e3-4c66-bdc0-2d193ddef912
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",BG,Energy carriers and technologies/Electricity,f61f58b8-5a56-4d77-ad34-7dbe66ec9165
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",AT,Energy carriers and technologies/Electricity,fe2e54f4-5200-410f-8b97-0ed5380183ed
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, 230V",NL,Energy carriers and technologies/Electricity,ff8e5c50-00c8-443f-aba9-a4d106937e8a
+electricity,"Electricity grid mix, consumption mix, at consumer, AC, < 1kV",EU-27,Energy carriers and technologies/Electricity,bb0a26d2-f6a6-4965-8653-2f18ec553bfe
+electricity,"Rail transport, technology mix, electricity driven, cargo",GLO,Transport services/Rail,7a78c7a6-c1d3-4909-9c98-f878eacee41b
+electricity,"Rail transport, technology mix, electricity driven, cargo",RER,Transport services/Rail,9d66aabb-906f-45f6-b3f3-6d002cae096d
+hard coal,"Hard Coal, consumption mix, at power plant, from underground and open pit mining",EU-27,Energy carriers and technologies/Hard coal based fuels,fd9db250-4998-11dd-ae16-0800200c9a66
+hard coal,"Hard coal mix, consumption mix, at consumer, technology mix",EU-27,Energy carriers and technologies/Hard coal based fuels,dff13196-75d9-4179-8b45-7b35891ac38e
+heat / steam,"Ethene (Ethylene), production mix, at plant, from steam cracking, gaseous",EU-27,Materials production/Organic chemicals,45e41797-e9a1-4ee9-af29-75ae71d1943f
+heat / steam,"Heat, consumption mix, at consumer, residential heating systems from light fuel oil (low sulphur), condensing boiler, max. heat output 14,9   kW, at a temperature level of 55°C",EU-27,Energy carriers and technologies/Heat and steam,db009012-338f-11dd-bd11-0800200c9a66
+heat / steam,"Heat, consumption mix, at consumer, residential heating systems from natural gas, condensing boiler, max. heat output 14,9 kW, at a temperature level of 55°C",EU-27,Energy carriers and technologies/Heat and steam,db009010-338f-11dd-bd11-0800200c9a66
+heat / steam,"Heat, consumption mix, at consumer, residential heating systems from wood pellets, boiler, max. heat output 14,9 kW, at a temperature level of 70°C",EU-27,Energy carriers and technologies/Heat and steam,db009011-338f-11dd-bd11-0800200c9a66
+heat / steam,"Process Steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SE,Energy carriers and technologies/Heat and steam,915e5c5e-8e4b-4990-bee9-038293fd9d60
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SI,Energy carriers and technologies/Heat and steam,0a33548a-0908-448d-bdbf-596943ad0070
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",GR,Energy carriers and technologies/Heat and steam,0d6065af-078a-418c-bf19-6760376f1765
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",DE,Energy carriers and technologies/Heat and steam,12a29842-81fb-4694-ac26-64020ff0ae7b
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",EE,Energy carriers and technologies/Heat and steam,1917c9a8-fd01-44b5-9b42-4f7b51f57f55
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CZ,Energy carriers and technologies/Heat and steam,1f6fcd79-bf76-4f57-95ac-b70b31167ef5
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",NO,Energy carriers and technologies/Heat and steam,2551a016-b83e-4e61-9110-8f59e8f02cc7
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",AT,Energy carriers and technologies/Heat and steam,31010a02-56e5-419a-9706-4025c9a81bf2
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",LT,Energy carriers and technologies/Heat and steam,31e37ee3-2c8b-4680-906d-6f2f4488d827
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",FR,Energy carriers and technologies/Heat and steam,36409607-ae77-4a89-80d4-949da359cf93
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",NL,Energy carriers and technologies/Heat and steam,4b380f00-cfe7-4a5d-bbfd-59bafa67ecf0
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CY,Energy carriers and technologies/Heat and steam,530e4c8d-ee58-4de2-9a92-fb86b471d676
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",DK,Energy carriers and technologies/Heat and steam,636440aa-c194-48bc-92fa-035b995d2daa
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",IT,Energy carriers and technologies/Heat and steam,6ada8308-f4ee-4def-b432-eaac27c205d9
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",BG,Energy carriers and technologies/Heat and steam,7f1a5baf-5be0-4581-beb9-e8786ed49cb3
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",PT,Energy carriers and technologies/Heat and steam,84b9422e-ad0b-4047-a9ef-e441022542af
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",HU,Energy carriers and technologies/Heat and steam,8842dd51-2603-4192-99d3-d734a1967dc8
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",RO,Energy carriers and technologies/Heat and steam,8e353488-37db-4973-b2bd-857338193063
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",GB,Energy carriers and technologies/Heat and steam,8f9131e5-909b-4481-8b28-703056976a71
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",FI,Energy carriers and technologies/Heat and steam,90681af1-335d-4b2c-8a18-446f79a35b25
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",IE,Energy carriers and technologies/Heat and steam,b41e0880-1264-47a1-ae64-c2363a51a27f
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CH,Energy carriers and technologies/Heat and steam,c72f0a66-bef9-4926-996d-a5423cfbea2e
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",ES,Energy carriers and technologies/Heat and steam,ca065807-cab0-468f-a6e5-bc5d12ed6f74
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SE,Energy carriers and technologies/Heat and steam,db821149-d4ec-4c3a-b52a-ef22a6d1e302
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",PL,Energy carriers and technologies/Heat and steam,dc8987af-bfce-4820-8230-3ee42ffe4c89
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SK,Energy carriers and technologies/Heat and steam,e560be6f-4b9d-4da1-b23f-aed4253f436b
+heat / steam,"Process steam from Heavy fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",BE,Energy carriers and technologies/Heat and steam,fccea4d2-8716-44fe-9d1c-9a9f00d45aa7
+heat / steam,"Process steam from Heavy fuel oil 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",EU-27,Energy carriers and technologies/Heat and steam,4e06ca2f-0a8d-42c9-8d50-cf3582372f5b
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",GB,Energy carriers and technologies/Heat and steam,08bdee5c-6e1d-41e2-b2e2-d7fa2a868add
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CH,Energy carriers and technologies/Heat and steam,0d5746cd-6865-4970-8306-d3921bde6a07
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",AT,Energy carriers and technologies/Heat and steam,13587de8-fda4-4637-9568-6634ed1b24c4
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CZ,Energy carriers and technologies/Heat and steam,21e40d38-6739-4fc0-811f-09b2962e88bd
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",DE,Energy carriers and technologies/Heat and steam,32a54433-1c03-46ae-91be-78c914feb806
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",NO,Energy carriers and technologies/Heat and steam,4cc9c5be-f2ef-47ac-a823-8c51c552269d
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",BG,Energy carriers and technologies/Heat and steam,60637492-73e3-466f-bb58-4d032a82aeb9
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",IE,Energy carriers and technologies/Heat and steam,6179c18b-197e-483a-924a-b34f70bbb01e
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",DK,Energy carriers and technologies/Heat and steam,6f6ad2b8-ef12-46a9-9aaa-41a09cdc87f8
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",PL,Energy carriers and technologies/Heat and steam,77db0ef8-11a4-44eb-ba7f-88484cc61693
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CY,Energy carriers and technologies/Heat and steam,7a0faa75-e7f1-4333-bf27-f49d629a2553
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",GR,Energy carriers and technologies/Heat and steam,8206f1af-4e92-463e-ab31-cf6c7739e2de
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",NL,Energy carriers and technologies/Heat and steam,9a97696f-2ad0-4f29-8adc-774f42a91056
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SI,Energy carriers and technologies/Heat and steam,9e5c4940-78b7-48ed-904e-a2482d0c1ffe
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",FI,Energy carriers and technologies/Heat and steam,9fd568ff-c202-4bf5-b341-4f327829ad15
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",ES,Energy carriers and technologies/Heat and steam,a725becd-b2a9-4b0a-a88f-d6ab1a5e4659
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",IT,Energy carriers and technologies/Heat and steam,aca0b443-7e0e-4f0e-9d1e-6af6da884a36
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SK,Energy carriers and technologies/Heat and steam,b8419600-7e7c-410d-b176-52f306b7d36d
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",BE,Energy carriers and technologies/Heat and steam,bcd16941-3da5-452d-8dab-f5890570243a
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",PT,Energy carriers and technologies/Heat and steam,c9e67b38-e7f4-4907-bfbe-1d80e1011b05
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",RO,Energy carriers and technologies/Heat and steam,ce1fe386-e87e-434e-95d5-0d9715c192d8
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",HU,Energy carriers and technologies/Heat and steam,dd225398-fe89-4e25-b821-3c38c3133d34
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",EE,Energy carriers and technologies/Heat and steam,e02a2b87-57dd-4e0c-825c-2dc17333e41a
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",LT,Energy carriers and technologies/Heat and steam,e22e9408-f3b7-486b-86e3-f54c5de23b8c
+heat / steam,"Process steam from Light fuel oil 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",FR,Energy carriers and technologies/Heat and steam,f3f9e2e4-b51e-49a8-81f9-221b95c54fc4
+heat / steam,"Process steam from Light fuel oil 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",EU-27,Energy carriers and technologies/Heat and steam,00f9cd63-cba5-4c94-ade3-a4248a9b9dc2
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",RO,Energy carriers and technologies/Heat and steam,1cf05b65-43c2-493c-9629-0ab468bc6bf4
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",DE,Energy carriers and technologies/Heat and steam,3175e00f-a6d5-46a1-a939-c46ba99343bc
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",BG,Energy carriers and technologies/Heat and steam,36fa5c52-1ada-418d-845f-629c9429552d
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",EU-27,Energy carriers and technologies/Heat and steam,423014a0-6cd1-47f7-ba78-d1a2d626265c
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",DK,Energy carriers and technologies/Heat and steam,52d8c821-a37a-43df-9356-1118105bc396
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",GR,Energy carriers and technologies/Heat and steam,587f2512-22e3-4f9c-9c1d-24e823c6f82e
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",LV,Energy carriers and technologies/Heat and steam,6e806596-477a-43c1-8716-0967937344ba
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",CY,Energy carriers and technologies/Heat and steam,702f452f-5936-4f27-bf39-f9af8923fbe6
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",BE,Energy carriers and technologies/Heat and steam,84ea1afa-4d04-4c83-8d7e-4fcc82e5f356
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",FI,Energy carriers and technologies/Heat and steam,8aaae512-4eee-43be-b0ca-48589ca0b4fa
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",NL,Energy carriers and technologies/Heat and steam,8af3c6cb-51bd-436b-8f49-2d8223cb3089
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",LT,Energy carriers and technologies/Heat and steam,8be5a4bb-2a5d-41a7-88e0-700a2424e906
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",IT,Energy carriers and technologies/Heat and steam,933a1490-7356-40c7-bcfb-800c6c4dcb79
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",EE,Energy carriers and technologies/Heat and steam,98289d8c-cbfb-438a-978a-598b1357e0f4
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",IE,Energy carriers and technologies/Heat and steam,ba7570a7-7a45-44d1-8949-6e4dc2568292
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",GB,Energy carriers and technologies/Heat and steam,bae2cad8-0a3e-4de8-b767-070ad53d2364
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",SI,Energy carriers and technologies/Heat and steam,bb6aa18a-9acf-4e0a-957c-6d7b8350a6f3
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",CZ,Energy carriers and technologies/Heat and steam,c6372760-cc1d-42c6-b139-77bcb6492236
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",HU,Energy carriers and technologies/Heat and steam,cb8dd6d8-5185-4bd9-bdc9-7123590f7329
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",ES,Energy carriers and technologies/Heat and steam,cef97a44-c484-4bfa-b0f1-bcd8c96c1569
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",NO,Energy carriers and technologies/Heat and steam,d6082887-a797-4841-a4e3-c1493b0c0353
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",AT,Energy carriers and technologies/Heat and steam,e3cd6a07-b8b5-46dd-881b-2b77f6c3f27c
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",FR,Energy carriers and technologies/Heat and steam,e7b2759e-186d-4bf6-aa98-41eb3dccfc3c
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",SK,Energy carriers and technologies/Heat and steam,e925898a-50ec-427c-a0d6-8696ac31a660
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",SE,Energy carriers and technologies/Heat and steam,f1bbe8c0-f67f-4773-8e4b-18b36779b1dc
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",CH,Energy carriers and technologies/Heat and steam,f4b59536-56bb-4cbc-aec5-790b84179720
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",PT,Energy carriers and technologies/Heat and steam,f70e4e1e-536f-497d-8a64-4528898da8bd
+heat / steam,"Process steam from heavy fuel oil, consumption mix, at plant, heat plant, MJ",PL,Energy carriers and technologies/Heat and steam,f8ab8f94-8e42-4dc3-ae50-7f530d4f12f1
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",HU,Energy carriers and technologies/Heat and steam,0dded263-a4ba-4a5b-8aea-2c4844cca498
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",ES,Energy carriers and technologies/Heat and steam,0f23ccbd-2c00-4894-ba15-da3957df2098
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",FR,Energy carriers and technologies/Heat and steam,15a3957d-ce14-404a-b1f6-792a71edeed0
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",DE,Energy carriers and technologies/Heat and steam,1709667f-24d8-4eb9-a361-a0c85ac65d85
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",BE,Energy carriers and technologies/Heat and steam,1d18b022-468b-45af-8b99-9fb095a33cc0
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",PT,Energy carriers and technologies/Heat and steam,1d9ec850-ef1f-498c-9208-acf0a7f02379
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",IE,Energy carriers and technologies/Heat and steam,1eb2b423-53be-4937-95be-8b4a69b6b9ad
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",FI,Energy carriers and technologies/Heat and steam,2a5cb618-62d7-4b8a-a2eb-78c91e1362d2
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",NO,Energy carriers and technologies/Heat and steam,2e88e74a-4f7c-42f0-ba85-bfa4233f47f1
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",LT,Energy carriers and technologies/Heat and steam,3858c45e-699a-4671-9819-3a8e9fa297b9
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",NL,Energy carriers and technologies/Heat and steam,40557971-68aa-4100-996b-ce090cdce5ad
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",RO,Energy carriers and technologies/Heat and steam,57430805-e82d-4aad-8d4a-25dcef7936f9
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",LV,Energy carriers and technologies/Heat and steam,5aa1f305-8d35-45bf-8a00-b44506f1fd38
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",EU-27,Energy carriers and technologies/Heat and steam,8d84ad61-928c-4be3-92b3-82e57da1ee51
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",CZ,Energy carriers and technologies/Heat and steam,952ccd7f-dc94-4f84-b2cf-007ef682f3f6
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",PL,Energy carriers and technologies/Heat and steam,a383f642-4951-4307-b412-f4bca15f1058
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",GB,Energy carriers and technologies/Heat and steam,b501b6bf-07c4-4d87-8857-dae693f3f02d
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",AT,Energy carriers and technologies/Heat and steam,b9e06fed-daec-4f13-b4de-b1ac1c886356
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",BG,Energy carriers and technologies/Heat and steam,ba5f4f8f-24ca-4dcd-aad2-5644f4e008ea
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",SE,Energy carriers and technologies/Heat and steam,bab6dd4e-a2ea-4fd9-a585-e8edafcb42e1
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",IT,Energy carriers and technologies/Heat and steam,c84025a7-1442-4200-b1d7-16b650017e6d
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",SK,Energy carriers and technologies/Heat and steam,cd6e0fc3-e568-4faa-b15e-b062fb7f6182
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",DK,Energy carriers and technologies/Heat and steam,cd966b19-e753-4215-9a43-eec6bddb79e8
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",EE,Energy carriers and technologies/Heat and steam,d6020cc8-ffc0-440c-b13f-c0c531879717
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",CH,Energy carriers and technologies/Heat and steam,d879e3dd-16ff-4dc4-b872-b953baf4078f
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",GR,Energy carriers and technologies/Heat and steam,d8f21c14-5418-453c-b458-f46ea11451c4
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",CY,Energy carriers and technologies/Heat and steam,e131e07d-f6b7-4429-bf23-3f101fcc99e0
+heat / steam,"Process steam from light fuel oil, consumption mix, at plant, heat plant, MJ",SI,Energy carriers and technologies/Heat and steam,f376db57-a86e-47cc-be5b-e4508d017fa6
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",NO,Energy carriers and technologies/Heat and steam,46cfb376-9c9e-451f-91d3-7ce14d60c508
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",BE,Energy carriers and technologies/Heat and steam,48b4bfd8-b8d2-4a9f-b605-618e1fbdd041
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",DK,Energy carriers and technologies/Heat and steam,56afe055-64dd-4cc8-927a-519245b1d5a8
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CH,Energy carriers and technologies/Heat and steam,5ffd4c0b-2873-47b6-8abb-dd42bfd90ea5
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",FI,Energy carriers and technologies/Heat and steam,709d5b4a-d428-4d77-a345-d2f1a7cbcea0
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",NL,Energy carriers and technologies/Heat and steam,735b28f9-593c-4ee2-a284-d9ac6a53798e
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",IT,Energy carriers and technologies/Heat and steam,90568196-9e1b-4eb4-8033-068c9351adea
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",LU,Energy carriers and technologies/Heat and steam,98a55c0e-2196-4fae-8e8e-283696169beb
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SE,Energy carriers and technologies/Heat and steam,cc1586c7-305b-4400-a85e-a54d7204330c
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",ES,Energy carriers and technologies/Heat and steam,cfab3236-d997-425c-bebd-a1b60310eaf4
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",GB,Energy carriers and technologies/Heat and steam,e81d1c6c-d422-4d68-8efb-a2d64a30aba6
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",FR,Energy carriers and technologies/Heat and steam,e95eb270-0932-4950-9072-10b90037c7f2
+heat / steam,"Process steam from natural gas 90 %, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",DE,Energy carriers and technologies/Heat and steam,f4f12d04-7105-4638-afea-753b0556241e
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",PT,Energy carriers and technologies/Heat and steam,053bdcf5-bb2b-4ddd-8662-cbfd8c38ee97
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",HU,Energy carriers and technologies/Heat and steam,07b3df94-53e8-46b7-b037-c972e1c71363
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",PL,Energy carriers and technologies/Heat and steam,112667bf-22f3-44fe-b1a8-99e473dfdbc6
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",GR,Energy carriers and technologies/Heat and steam,14565ba0-86fb-4779-99a9-bbf4d6dc4bfe
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",BG,Energy carriers and technologies/Heat and steam,1f0bc2c2-8adc-42f1-9f75-5ffc27ff3f2b
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",AT,Energy carriers and technologies/Heat and steam,24442808-d201-4341-8bfa-f917072a0b9d
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",RO,Energy carriers and technologies/Heat and steam,2eba79fc-6cac-4e60-bf55-7740b2cdcfe0
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",EU-27,Energy carriers and technologies/Heat and steam,90fd9728-e56b-4a82-b631-7d32572036f9
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",IE,Energy carriers and technologies/Heat and steam,b365c16e-d919-4d54-ac04-aee9563e45b9
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",CZ,Energy carriers and technologies/Heat and steam,c56e3664-9338-4c84-a766-87201b92fd3e
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SK,Energy carriers and technologies/Heat and steam,c6a98580-217e-4770-9256-c31a0b004dc3
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",SI,Energy carriers and technologies/Heat and steam,ceeb4a1a-3f76-4a0c-bf9e-032275044947
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",LT,Energy carriers and technologies/Heat and steam,e87b056b-aba7-492f-ad7c-25e9486ea41e
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",LV,Energy carriers and technologies/Heat and steam,fc0019a5-3247-41dd-90bb-041e89ef3839
+heat / steam,"Process steam from natural gas 90%, consumption mix, at power plant, heat plant, MJ, 90 % efficiency",EE,Energy carriers and technologies/Heat and steam,fe71f291-65d4-4c66-875f-0c737ee264d2
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",SK,Energy carriers and technologies/Heat and steam,00174864-910e-4952-8f02-6ea3a2efa77b
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",SI,Energy carriers and technologies/Heat and steam,0cbf76cc-0192-4617-acd3-0fdb3cecf6c7
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",AT,Energy carriers and technologies/Heat and steam,0deb15f0-518a-11dd-ae16-0800200c9a66
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",RO,Energy carriers and technologies/Heat and steam,278579f1-8f98-423c-adcc-70e0d780d827
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",PT,Energy carriers and technologies/Heat and steam,2b47bfb2-1d7d-4cb7-9abe-f535d4cc72b0
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",PL,Energy carriers and technologies/Heat and steam,3e8cad2f-a78b-47f5-a741-5b82b97f7a3e
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",NO,Energy carriers and technologies/Heat and steam,41ef4f48-2a2e-485e-8680-c12dedb89c97
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",NL,Energy carriers and technologies/Heat and steam,4cffadc4-e2a2-4d34-9087-e54a2cfa4bd0
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",LV,Energy carriers and technologies/Heat and steam,5d604c45-a693-4b9a-9455-0e626575964d
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",LU,Energy carriers and technologies/Heat and steam,5ea6beb4-dc87-4a4e-b502-0a61317c661d
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",LT,Energy carriers and technologies/Heat and steam,64a67216-dbc6-4c3b-9246-f2123d92e439
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",IT,Energy carriers and technologies/Heat and steam,65c89403-5e54-46e5-9152-a8b00b100537
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",IE,Energy carriers and technologies/Heat and steam,674dec3e-9b5f-4a15-9d61-d0fdb44d01d3
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",HU,Energy carriers and technologies/Heat and steam,68839bdf-50e2-40dc-a6ec-ce26b770d294
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",GR,Energy carriers and technologies/Heat and steam,6fa573e3-1df3-4f48-b4f3-20f3c51d7098
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",GB,Energy carriers and technologies/Heat and steam,7bb738bb-0976-4d80-9ec9-cce59b3b04da
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",FR,Energy carriers and technologies/Heat and steam,986c3234-9ed9-46c3-9b71-abe9f10c77a6
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",FI,Energy carriers and technologies/Heat and steam,a0e9cd53-883f-403b-91bf-37ed9861f6e5
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",ES,Energy carriers and technologies/Heat and steam,a5864d27-3ac8-4843-9726-86ce78d9934d
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",EE,Energy carriers and technologies/Heat and steam,a86dd154-849e-41c0-b117-8f7e3dd57a6e
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",DK,Energy carriers and technologies/Heat and steam,ac96ecc2-0be5-4176-a985-fe2c77a10090
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",DE,Energy carriers and technologies/Heat and steam,ae4d0105-cbf1-4284-9b70-d898bd84a28e
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",CZ,Energy carriers and technologies/Heat and steam,b230247d-6929-460c-a209-e41f8a072518
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",CH,Energy carriers and technologies/Heat and steam,b4404340-352a-46c1-a52e-ad6b40ee742a
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",BG,Energy carriers and technologies/Heat and steam,b55fb775-82ac-4947-ad48-a342d1d8cd45
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",BE,Energy carriers and technologies/Heat and steam,b82b7e54-9f94-4dee-b25e-54cccc0a4103
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",SE,Energy carriers and technologies/Heat and steam,e069b53f-3825-4111-8c61-a4befcaff5aa
+heat / steam,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ",EU-27,Energy carriers and technologies/Heat and steam,e6b42a88-7301-485e-98d7-202cb33505e2
+heat / steam,"Propene (Propylene), production mix, at plant, from steam cracking, gaseous",EU-27,Materials production/Organic chemicals,ec09778b-711d-4078-8a9a-6cd37c4a4176
+transport,"Articulated lorry transport, Euro 0, 1, 2, 3, 4 mix, 40 t total weight, 27 t max payload",RER,Transport services/Road,b444f4d0-3393-11dd-bd11-0800200c9a66
+transport,"Articulated lorry transport, Euro 0, 1, 2, 3, 4 mix, 40 t total weight, 27 t max payload",RER,Transport services/Road,b444f4d1-3393-11dd-bd11-0800200c9a66
+transport,"Lorry transport, Euro 0, 1, 2, 3, 4 mix, 22 t total weight, 17,3 t max payload",RER,Transport services/Road,b444f4d2-3393-11dd-bd11-0800200c9a66
+transport,"Lorry transport, Euro 0, 1, 2, 3, 4 mix, 22 t total weight, 17,3t max payload",RER,Transport services/Road,b444f4d3-3393-11dd-bd11-0800200c9a66
+transport,"Mining Truck, technology mix, 220 t payload, 1.700 kW",RER,Transport services/Other transport,40d64e6d-a823-471e-b759-339027c0a4f7
+transport,"Mining Truck, technology mix, 220 t payload, 1.700 kW",GLO,Transport services/Other transport,6b0d5bef-6e69-4b8c-98e2-31a67fe890bc
+transport,"Small lorry transport, Euro 0, 1, 2, 3, 4 mix, 7,5 t total weight, 3,3 t max payload",RER,Transport services/Road,b444f4d4-3393-11dd-bd11-0800200c9a66
+transport,"Small lorry transport, Euro 0, 1, 2, 3, 4 mix, 7,5 t total weight, 3,3 t max payload",RER,Transport services/Road,b4451be0-3393-11dd-bd11-0800200c9a66
+diesel,"Diesel mix at refinery, production mix, at refinery, from crude oil and bio components, fuel supply, 10 ppm sulphur, 5.75 wt.% bio components",EU-27,Energy carriers and technologies/Crude oil based fuels,1ea201ab-eec9-4356-93d8-3a4905ea35cd
+diesel,"Diesel, consumption mix, at refinery, from crude oil, 200 ppm sulphur",EU-15,Energy carriers and technologies/Crude oil based fuels,244524ed-7b85-4548-b345-f58dc5cf9dac
+diesel,"Rail transport, technology mix, diesel driven, cargo",GLO,Transport services/Rail,cc2db53f-724c-44ac-a6fd-0c0da36768df
+diesel,"Rail transport, technology mix, diesel driven, cargo",RER,Transport services/Rail,db009023-338f-11dd-bd11-0800200c9a66
+cement raw materials,Dummy_Limestone,,Dummy processes,a8b1d4b6-3104-455a-9584-ea54acf7addb
+cement raw materials,"Lightweight concrete block, production mix, at plant, expanded clay as base material",RER,Systems/Construction,898618b6-3306-11dd-bd11-0800200c9a66
+cement raw materials,"Porocalce plaster production, Production mix at plant - Southern Italy, Porocalce plaster - Milling and mixing of sand, perlite, expanded glass, calcium hydroxide, 1 kg, Plaster",IT,Materials production/Other mineral materials,da78eea3-ead1-4379-80af-14a991a2a746
+cement raw materials,"Portland cement (CEM I), CEMBUREAU production mix, at plant, CEMBUREAU technology mix, EN 197-1",RER,Materials production/Other mineral materials,600573dd-dfa5-44e5-b458-8727e793ffd7
+cement raw materials,"Pre-cast concrete, production mix, at plant, minimum reinforcement, concrete type C20/25, without consideration of casings",RER,Systems/Construction,898618b0-3306-11dd-bd11-0800200c9a66
+cement raw materials,"Sand 0/2, production mix, at plant, wet and dry quarry, undried",RER,Materials production/Other mineral materials,898618b1-3306-11dd-bd11-0800200c9a66
+cement raw materials,"Very fine milled silica sand d50 = 20 micrometer, at plant, Production, median diameter of silica sand grains is 20 micrometers",EU-27,Materials production/Other mineral materials,b81d1e8f-5a19-483a-8077-4799839ecf26
+blade materials,"Continuous filament glass fibre (assembled rovings), at plant",RER,Materials production/Glass and ceramics,d1befc51-af18-4725-b356-3c79be66b249
+blade materials,"Continuous filament glass fibre (direct rovings), at plant",RER,Materials production/Glass and ceramics,6756d1f6-8661-452f-badf-bd386a8b947a
+blade materials,"Continuous filament glass fibre (dry chopped strands), at plant",RER,Materials production/Glass and ceramics,b1661cc6-b2f5-46ae-8ce0-f1d33ac7e1af
+blade materials,"Continuous filament glass fibre (wet chopped strands), at plant",RER,Materials production/Glass and ceramics,d176c895-2f1a-4596-804a-0db4d363f8ab
