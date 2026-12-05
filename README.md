@@ -20,11 +20,13 @@ Blade lifetime does not change results per tonne of waste. It would matter only 
 
 | Route | Cut-off | CFF (A = 0.5, B = 0) | Substitution |
 |---|---|---|---|
-| Landfill | 30 | | |
-| Incineration (ELCD datasets, energy credits built in) | | | 349 |
+| Landfill | 30 | 30 | 30 |
+| Incineration (ELCD datasets, energy credits built in) | n/a | 349 | 349 |
 | Cement co-processing | 815 | -212 | -273 |
 | Mechanical recycling, glass fibre credit | 51 | -263 | -532 |
 | Mechanical recycling, filler credit | 51 | +17 | +29 |
+
+Landfill gives the same value under every rule, because nothing is recovered and nothing is credited. For incineration, the ELCD datasets already contain the energy credits and cannot be split, so no cut-off value can be given; under the CFF with B = 0 energy recovery keeps its full credit, so the CFF value equals the substitution value.
 
 The choice of accounting rule changes the result for co-processing by about 1,090 kg and decides whether it is the worst or the best route but one. Breakdowns and assumptions: [`results/manual_results.md`](results/manual_results.md).
 
