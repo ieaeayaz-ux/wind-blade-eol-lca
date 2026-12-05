@@ -24,7 +24,7 @@ Allocation: none. Providers linked explicitly ("Only link default providers").
 
 ## Assumptions
 
-- Composition 70% glass fibre, 30% epoxy (upper end of Liu, Meng and Barlow 2018).
+- Composition 70% glass fibre, 30% epoxy (upper end of Liu, Meng and Barlow 2019).
 - Epoxy: 30 MJ/kg, 70 wt% carbon, so 770 kg fossil CO2 per tonne of blade when burned.
 - Hard coal: 25.8 MJ/kg, 94.6 kg CO2/GJ (IPCC 2006), so 349 kg coal replaced.
 - Glass fibre: 22% CaO (121 kg avoided calcination CO2) and 54% SiO2 (378 kg sand replaced).
