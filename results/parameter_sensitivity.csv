@@ -1,0 +1,64 @@
+route,parameter,setting,value,climate_kg_co2e
+"Blade end of life mechanical recycling (substitution, filler)",base,base,,29.1
+"Blade end of life mechanical recycling (substitution, filler)",gf_share,low,0.6,29.1
+"Blade end of life mechanical recycling (substitution, filler)",gf_share,high,0.75,29.1
+"Blade end of life mechanical recycling (substitution, filler)",rec_yield,low,0.4,36.9
+"Blade end of life mechanical recycling (substitution, filler)",rec_yield,high,0.7,21.2
+"Blade end of life mechanical recycling (substitution, filler)",gf_ratio,low,0.5,29.1
+"Blade end of life mechanical recycling (substitution, filler)",gf_ratio,high,1.0,29.1
+"Blade end of life mechanical recycling (substitution, filler)",shred_mj,low,0.14,7.2
+"Blade end of life mechanical recycling (substitution, filler)",shred_mj,high,0.54,74.5
+"Blade end-of-life, cement co-processing (cut-off",base,base,,815.4
+"Blade end-of-life, cement co-processing (cut-off",gf_share,low,0.6,1072.1
+"Blade end-of-life, cement co-processing (cut-off",gf_share,high,0.75,687.1
+"Blade end-of-life, cement co-processing (cut-off",rec_yield,low,0.4,815.4
+"Blade end-of-life, cement co-processing (cut-off",rec_yield,high,0.7,815.4
+"Blade end-of-life, cement co-processing (cut-off",gf_ratio,low,0.5,815.4
+"Blade end-of-life, cement co-processing (cut-off",gf_ratio,high,1.0,815.4
+"Blade end-of-life, cement co-processing (cut-off",shred_mj,low,0.14,793.6
+"Blade end-of-life, cement co-processing (cut-off",shred_mj,high,0.54,860.8
+"Blade end-of-life, cement co-processing (substitution)",base,base,,-273.2
+"Blade end-of-life, cement co-processing (substitution)",gf_share,low,0.6,-321.4
+"Blade end-of-life, cement co-processing (substitution)",gf_share,high,0.75,-249.1
+"Blade end-of-life, cement co-processing (substitution)",rec_yield,low,0.4,-273.2
+"Blade end-of-life, cement co-processing (substitution)",rec_yield,high,0.7,-273.2
+"Blade end-of-life, cement co-processing (substitution)",gf_ratio,low,0.5,-273.2
+"Blade end-of-life, cement co-processing (substitution)",gf_ratio,high,1.0,-273.2
+"Blade end-of-life, cement co-processing (substitution)",shred_mj,low,0.14,-295.1
+"Blade end-of-life, cement co-processing (substitution)",shred_mj,high,0.54,-227.8
+"Blade end-of-life, incineration",base,base,,349.2
+"Blade end-of-life, incineration",gf_share,low,0.6,448.0
+"Blade end-of-life, incineration",gf_share,high,0.75,299.9
+"Blade end-of-life, incineration",rec_yield,low,0.4,349.2
+"Blade end-of-life, incineration",rec_yield,high,0.7,349.2
+"Blade end-of-life, incineration",gf_ratio,low,0.5,349.2
+"Blade end-of-life, incineration",gf_ratio,high,1.0,349.2
+"Blade end-of-life, incineration",shred_mj,low,0.14,349.2
+"Blade end-of-life, incineration",shred_mj,high,0.54,349.2
+"Blade end-of-life, landfill",base,base,,30.3
+"Blade end-of-life, landfill",gf_share,low,0.6,36.2
+"Blade end-of-life, landfill",gf_share,high,0.75,27.3
+"Blade end-of-life, landfill",rec_yield,low,0.4,30.3
+"Blade end-of-life, landfill",rec_yield,high,0.7,30.3
+"Blade end-of-life, landfill",gf_ratio,low,0.5,30.3
+"Blade end-of-life, landfill",gf_ratio,high,1.0,30.3
+"Blade end-of-life, landfill",shred_mj,low,0.14,30.3
+"Blade end-of-life, landfill",shred_mj,high,0.54,30.3
+"Blade end-of-life, mechanical recycling (cut-off)",base,base,,51.0
+"Blade end-of-life, mechanical recycling (cut-off)",gf_share,low,0.6,51.0
+"Blade end-of-life, mechanical recycling (cut-off)",gf_share,high,0.75,51.0
+"Blade end-of-life, mechanical recycling (cut-off)",rec_yield,low,0.4,52.9
+"Blade end-of-life, mechanical recycling (cut-off)",rec_yield,high,0.7,49.1
+"Blade end-of-life, mechanical recycling (cut-off)",gf_ratio,low,0.5,51.0
+"Blade end-of-life, mechanical recycling (cut-off)",gf_ratio,high,1.0,51.0
+"Blade end-of-life, mechanical recycling (cut-off)",shred_mj,low,0.14,29.1
+"Blade end-of-life, mechanical recycling (cut-off)",shred_mj,high,0.54,96.4
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",base,base,,-532.0
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",gf_share,low,0.6,-532.0
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",gf_share,high,0.75,-532.0
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",rec_yield,low,0.4,-371.1
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",rec_yield,high,0.7,-692.8
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",gf_ratio,low,0.5,-322.7
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",gf_ratio,high,1.0,-696.4
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",shred_mj,low,0.14,-553.8
+"Blade end-of-life, mechanical recycling (substitution glass fibre)",shred_mj,high,0.54,-486.5
